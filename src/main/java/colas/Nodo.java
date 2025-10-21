@@ -9,4 +9,8 @@ public class Nodo<T> {
         this.dato = dato;
         this.refSiguiente = null;
     }
+    
+    public T getDato() {
+        return dato;
+    }
 }
